@@ -74,4 +74,8 @@ Known limits, stated honestly in the listing: public, preview-enabled channels o
 
 ## More from Apitory
 
+Same family, different cut:
+
+- [Telegram News Monitor](https://github.com/Apitory/telegram-news-monitor) — run it on Apify: https://apify.com/apitory/telegram-news-monitor
+
 Full catalogue: https://apitory.com · All Actors: https://apify.com/apitory · All projects: https://github.com/Apitory

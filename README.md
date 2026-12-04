@@ -68,7 +68,7 @@ Pay per event: **$0.00005 per run start + $0.0015 per delivered post** ($1.50 pe
 
 **[Telegram Channel Scraper — Apify Store](https://apify.com/apitory/telegram-channel-scraper)**
 
-Known limits, stated honestly in the listing: public, preview-enabled channels only — a channel that has disabled its web preview cannot be read without a Telegram account, and that is a Telegram platform limit that applies to every no-login scraper (such channels come back as `status: "preview_disabled"`, free of charge). Deleted posts are unrecoverable, and post IDs have gaps where posts were deleted — a gap is not a missed post. Forward counts are not displayed by the web preview, so `forwards` is reported as `null`, never invented. Support: apitoryhq@gmail.com.
+Known limits, stated honestly in the listing: public, preview-enabled channels only — a channel that has disabled its web preview cannot be read without a Telegram account, and that is a Telegram platform limit that applies to every no-login scraper (such channels come back as `status: "preview_disabled"`, free of charge). Deleted posts are unrecoverable, and post IDs have gaps where posts were deleted — a gap is not a missed post. Forward counts are not displayed by the web preview, so `forwards` is reported as `null`, never invented. Support: support@apitory.com.
 
 ---
 
